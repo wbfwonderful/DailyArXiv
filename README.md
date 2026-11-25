@@ -7,7 +7,7 @@ Papers are sorted by last update time, with up to 25 query results per topic bef
 
 You can click the 'Watch' button to receive daily email notifications.
 
-Last update: 2026-11-24
+Last update: 2026-11-25
 
 ## Video Anomaly Detection
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
@@ -41,6 +41,19 @@ Last update: 2026-11-24
 ## Video Understanding
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
+| **[OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?](https://arxiv.org/abs/2611.31022v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[RAPID: Codec-Aware Video Decoding for Efficient Long-Video Understanding](https://arxiv.org/abs/2611.30557v1)** | 2026-11-23 | 2026-11-23 | 16 pages, 16 figures |
+| **[SVUBench: A Comprehensive Benchmark for Proactive Streaming Video Understanding](https://arxiv.org/abs/2611.30541v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[AVIS: Adaptive Test-Time Scaling for Vision-Language Models](https://arxiv.org/abs/2606.11576v2)** | 2026-06-10 | 2026-11-23 | <details><summary>NeurI...</summary><p>NeurIPS 2026. Project page: https://avis-vlm.github.io/</p></details> |
+| **[Teaching How to Reason, Beyond What to Answer: Evidence-Faithful On-Policy Distillation for streaming video understanding](https://arxiv.org/abs/2611.30040v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?](https://arxiv.org/abs/2611.06083v2)** | 2026-11-04 | 2026-11-23 |  |
+| **[Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution](https://arxiv.org/abs/2611.29901v1)** | 2026-11-23 | 2026-11-23 | <details><summary>7 pag...</summary><p>7 pages, 10 figures, 2 tables</p></details> |
+| **[Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs](https://arxiv.org/abs/2611.29728v1)** | 2026-11-22 | 2026-11-22 |  |
+| **[CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation](https://arxiv.org/abs/2611.29489v1)** | 2026-11-22 | 2026-11-22 |  |
+| **[ASSEMBLE: Atomic Skills for Evidence-Grounded Video Reasoning](https://arxiv.org/abs/2609.32466v2)** | 2026-09-26 | 2026-11-22 |  |
+| **[MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding](https://arxiv.org/abs/2611.29154v1)** | 2026-11-22 | 2026-11-22 |  |
+| **[Pop-Up Distractions Reveal Bag-of-Events Behavior in Video Large Language Models](https://arxiv.org/abs/2605.27101v3)** | 2026-05-26 | 2026-11-21 | EACL 2027 |
 | **[LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding](https://arxiv.org/abs/2611.28635v1)** | 2026-11-21 | 2026-11-21 |  |
 | **[MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents](https://arxiv.org/abs/2611.27646v1)** | 2026-11-20 | 2026-11-20 | <details><summary>24 pa...</summary><p>24 pages, 3 figures. Code: https://github.com/roverx12345/MoHA</p></details> |
 | **[VMSA: Video Memory Skill Agent for Long Video Understanding](https://arxiv.org/abs/2611.27381v1)** | 2026-11-20 | 2026-11-20 |  |
@@ -53,46 +66,33 @@ Last update: 2026-11-24
 | **[WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](https://arxiv.org/abs/2611.26409v1)** | 2026-11-19 | 2026-11-19 |  |
 | **[Better Retrieval, Not Better Binding: Pretraining Exposure in Egocentric Video Retrieval](https://arxiv.org/abs/2611.26120v1)** | 2026-11-19 | 2026-11-19 | <details><summary>17 pa...</summary><p>17 pages, 4 figures, 3 tables</p></details> |
 | **[ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding](https://arxiv.org/abs/2611.26024v1)** | 2026-11-19 | 2026-11-19 |  |
-| **[EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents](https://arxiv.org/abs/2611.25889v1)** | 2026-11-19 | 2026-11-19 |  |
-| **[Bridging Time and Space: Decoupled Spatio-Temporal Alignment for Video Grounding](https://arxiv.org/abs/2604.08014v4)** | 2026-04-09 | 2026-11-19 |  |
-| **[VidToC: Rethinking Video Token Compression for Multimodal Large Language Models](https://arxiv.org/abs/2611.25574v1)** | 2026-11-19 | 2026-11-19 | 24 pages, 7 figures |
-| **[ActMem: From Latent Memory Reasoning to Grounded Robotic Action](https://arxiv.org/abs/2611.25461v1)** | 2026-11-19 | 2026-11-19 | <details><summary>17 pa...</summary><p>17 pages, 11 figures, 6 tables. Code and checkpoints: https://github.com/LigphiDonk/ActMem</p></details> |
-| **[Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding](https://arxiv.org/abs/2611.24267v2)** | 2026-11-18 | 2026-11-19 |  |
-| **[Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity](https://arxiv.org/abs/2611.24891v1)** | 2026-11-18 | 2026-11-18 | <details><summary>20 pa...</summary><p>20 pages, 6 figures, 2 tables. Includes appendices</p></details> |
-| **[A$^3$Bench: Compositional Reasoning over Aggressive Interactions in Videos](https://arxiv.org/abs/2611.24762v1)** | 2026-11-18 | 2026-11-18 |  |
-| **[M3OPD-Reasoner: An Open Recipe for Post-Training Multimodal Reasoning with Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.23034v2)** | 2026-11-17 | 2026-11-18 |  |
-| **[Quicksviewer: An LMM with Early Video Compression using Annealed Gumbel-Softmax](https://arxiv.org/abs/2504.15270v2)** | 2025-04-21 | 2026-11-18 |  |
-| **[Visual Token Coding for Video Multimodal Large Language Models](https://arxiv.org/abs/2608.28008v2)** | 2026-08-28 | 2026-11-18 | 11 pages, 5 figures |
-| **[VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions](https://arxiv.org/abs/2611.24184v1)** | 2026-11-18 | 2026-11-18 |  |
-| **[PEARL: Personalized Streaming Video Understanding with Runtime-Defined Concepts](https://arxiv.org/abs/2603.20422v2)** | 2026-03-20 | 2026-11-18 | Arxiv Submission v2 |
-| **[APS: Adaptive Partitioning-Based Frame Selection for Long Video Understanding](https://arxiv.org/abs/2611.24079v1)** | 2026-11-18 | 2026-11-18 |  |
 
 ## Multimodal Large Language Model
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
-| **[S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence](https://arxiv.org/abs/2611.28649v1)** | 2026-11-21 | 2026-11-21 |  |
-| **[Reducing Permutation Sensitivity in Multimodal Large Language Models via Shared Positions and Attention-Only Distillation](https://arxiv.org/abs/2611.28612v1)** | 2026-11-21 | 2026-11-21 |  |
-| **[CLASP: Deciding Structure and Claims Before Decoding for Whole-Slide Pathology Report Generation](https://arxiv.org/abs/2611.28576v1)** | 2026-11-21 | 2026-11-21 |  |
-| **[EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries](https://arxiv.org/abs/2611.28574v1)** | 2026-11-21 | 2026-11-21 | <details><summary>28 pa...</summary><p>28 pages, 26 figures. Project page: https://evovim.github.io/</p></details> |
-| **[From Reward Engineering to Data-Centric Reinforcement Learning for Effective Agentic Visual Tool Use](https://arxiv.org/abs/2611.28558v1)** | 2026-11-21 | 2026-11-21 | 11 pages, 4 figures |
-| **[X-AQA: Unifying Action Quality Assessment with Multimodal Large Language Models and Multi-Domain Learning](https://arxiv.org/abs/2611.28548v1)** | 2026-11-21 | 2026-11-21 |  |
-| **[Beyond Relevance: An Empirical Study of Multimodal LLMs for Diversity-Aware Recommendation Reranking](https://arxiv.org/abs/2611.28379v1)** | 2026-11-20 | 2026-11-20 |  |
-| **[A Unified Evaluation Framework for Trustworthy Large Language Models, Agentic AI, and Multimodal Systems](https://arxiv.org/abs/2609.19524v3)** | 2026-09-17 | 2026-11-20 |  |
-| **[The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search](https://arxiv.org/abs/2611.27899v1)** | 2026-11-20 | 2026-11-20 | 8 pages, 3 figures |
-| **[Automating Multi-View Quality Assessment of 3D Annotation Layouts](https://arxiv.org/abs/2611.27621v1)** | 2026-11-20 | 2026-11-20 | 11 pages, 5 figures |
-| **[Fix Where It Fails: Root-Cause-Guided Agentic Harness Optimization for Scene Graph Generation](https://arxiv.org/abs/2611.27529v1)** | 2026-11-20 | 2026-11-20 |  |
-| **[OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning](https://arxiv.org/abs/2609.16057v2)** | 2026-09-13 | 2026-11-20 |  |
-| **[Taking Apart and Putting Together: Tracking Objects Through Physical Transformations](https://arxiv.org/abs/2611.27398v1)** | 2026-11-20 | 2026-11-20 | <details><summary>Proje...</summary><p>Project page: https://davidegardenal.github.io/tipo-tracking</p></details> |
-| **[WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](https://arxiv.org/abs/2611.27365v1)** | 2026-11-20 | 2026-11-20 | <details><summary>15 pa...</summary><p>15 pages, 6 figures, 7 tables. Code and models: https://github.com/Tencent/WePocketModel and https://huggingface.co/collections/tencent/wepocketmodel. Zhiqiang Yuan, Qiwei Yan, and Liwei Yang contributed equally. Corresponding author: Jinchao Zhang</p></details> |
-| **[CatalyticMLLM: A Graph-Text Multimodal Large Language Model for Catalytic Materials](https://arxiv.org/abs/2605.17254v5)** | 2026-05-17 | 2026-11-20 | 71 page |
-| **[SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement](https://arxiv.org/abs/2611.27285v1)** | 2026-11-20 | 2026-11-20 |  |
-| **[EAGLE: Entity-Aware Grounding with Layered Evidence for High-Resolution Image Understanding](https://arxiv.org/abs/2611.27264v1)** | 2026-11-20 | 2026-11-20 | 9 pages, 4 figures |
-| **[Zero-shot Video Moment Retrieval via Off-the-shelf Multimodal Large Language Models](https://arxiv.org/abs/2501.07972v3)** | 2025-01-14 | 2026-11-20 | <details><summary>Accep...</summary><p>Accepted by AAAI 2025</p></details> |
-| **[When MLLMs miss what humans read: diagnosing and learning to read squint text](https://arxiv.org/abs/2610.13465v2)** | 2026-10-09 | 2026-11-20 |  |
-| **[The Projector Forgets Too: Joint Merging for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2604.14016v2)** | 2026-04-15 | 2026-11-20 |  |
-| **[SAME: Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2602.01990v4)** | 2026-02-02 | 2026-11-20 | <details><summary>Accep...</summary><p>Accepted to ICML 2026. Code is available at https://github.com/LAMDA-CL/Prism</p></details> |
-| **[FM4SAR-Bench 1.0: Towards A Fair Benchmark for Evaluating Foundation Models for SAR Image Interpretation](https://arxiv.org/abs/2611.27158v1)** | 2026-11-20 | 2026-11-20 |  |
-| **[DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions](https://arxiv.org/abs/2611.26298v2)** | 2026-11-19 | 2026-11-20 |  |
-| **[Towards Embodied Air-Ground Cooperative Object Search: Benchmark, Dataset and Agentic Method](https://arxiv.org/abs/2609.08402v3)** | 2026-09-08 | 2026-11-20 | <details><summary>22 pa...</summary><p>22 pages, 6 figures, 20 tables; includes appendices. v3: corrected author list and abstract metadata; manuscript content unchanged from v2</p></details> |
-| **[Reason in the Words You Speak: Idiolectal Paraphrasing Off-Policy Traces for Reasoning Distillation in VideoLLMs](https://arxiv.org/abs/2608.26684v4)** | 2026-08-27 | 2026-11-20 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. Project page: https://mlv.kaist.ac.kr/VideoEcho-R1/</p></details> |
+| **[LatentWeave: Test-Time Latent Optimization for Multimodal Reasoning](https://arxiv.org/abs/2610.39557v2)** | 2026-10-29 | 2026-11-23 |  |
+| **[MuseBench: Benchmarking Intent-Level Audiovisual Arts Understanding in MLLMs](https://arxiv.org/abs/2606.30026v2)** | 2026-06-29 | 2026-11-23 | <details><summary>Proje...</summary><p>Project page: https://musebench.github.io</p></details> |
+| **[OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?](https://arxiv.org/abs/2611.31022v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind](https://arxiv.org/abs/2611.30900v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://arxiv.org/abs/2611.30662v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[Auxiliary Clues Aware's Geometry Problem Solving](https://arxiv.org/abs/2611.30617v1)** | 2026-11-23 | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted by NeurIPS2026</p></details> |
+| **[Test-Time Latent Computation to Improve Visual Perception in Multimodal Large Language Models](https://arxiv.org/abs/2611.30480v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[Rethinking the Evaluation of Contrastive Decoding for Hallucination Mitigation in Multimodal Large Language Models](https://arxiv.org/abs/2611.30460v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[TamperCert: A Benchmark for Detecting Text Tampering in Degree Certificates](https://arxiv.org/abs/2611.30419v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](https://arxiv.org/abs/2611.27365v2)** | 2026-11-20 | 2026-11-23 | <details><summary>15 pa...</summary><p>15 pages, 6 figures, 7 tables. Code and models: https://github.com/Tencent/WePocketModel and https://huggingface.co/collections/tencent/wepocketmodel. Zhiqiang Yuan, Qiwei Yan, and Liwei Yang contributed equally. Corresponding author: Jinchao Zhang</p></details> |
+| **[Face Is Not All You Need: MIME Benchmark for Incomplete Multimodal Emotion Recognition](https://arxiv.org/abs/2611.30288v1)** | 2026-11-23 | 2026-11-23 | <details><summary>Publi...</summary><p>Published in the Proceedings of the 34th ACM International Conference on Multimedia (ACM MM '26), November 10--14, 2026, Rio de Janeiro, Brazil</p></details> |
+| **[Wave-Particle (Continuous-Discrete) Dualistic Visual Tokenization for Unified Understanding and Generation](https://arxiv.org/abs/2511.01593v2)** | 2025-11-03 | 2026-11-23 | <details><summary>We wo...</summary><p>We would like to keep this work private for the time being while we continue to refine the manuscript</p></details> |
+| **[TriSegAgent: Context-Efficient 3D Annotation with MLLMs via Tri-Planes](https://arxiv.org/abs/2611.30240v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[ToWo-VTON: Take-Off Wear-On Virtual Try-On via Topology-aware Decoupling](https://arxiv.org/abs/2611.30203v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[PhysAgent: A Multi-Agent Framework for Reliable Remote Heart Rate Estimation](https://arxiv.org/abs/2608.00066v2)** | 2026-07-29 | 2026-11-23 |  |
+| **[OmniSenMo: A Unified Multisensory Language Model for Generalizable Human Motion Estimation, Understanding, and Prediction](https://arxiv.org/abs/2611.30176v1)** | 2026-11-23 | 2026-11-23 | <details><summary>Proje...</summary><p>Project website: https://ch3ngguo.github.io/omnisenmo/</p></details> |
+| **[AdaC-GRPO: Towards Mastering Long-Horizon Visual Sudoku Puzzles via Adaptive Curriculum Learning](https://arxiv.org/abs/2610.13184v2)** | 2026-10-09 | 2026-11-23 |  |
+| **[GlyphWeaver: Unlocking Glyph Design Creativity with Uniform Glyph DSL and AI](https://arxiv.org/abs/2509.08444v3)** | 2025-09-10 | 2026-11-23 |  |
+| **[EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning](https://arxiv.org/abs/2611.26380v2)** | 2026-11-19 | 2026-11-23 | 44 pages |
+| **[Cross-modal RAG: Sub-dimensional Text-to-Image Retrieval-Augmented Generation](https://arxiv.org/abs/2505.21956v4)** | 2025-05-28 | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted to EACL 2027</p></details> |
+| **[Antiphony: A Dual-Process Agent for Deepfake Video Detection with Real-Video Calibration](https://arxiv.org/abs/2611.29999v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[Divide and Conquer: A Hybrid Strategy Defeats Multimodal Large Language Models](https://arxiv.org/abs/2412.16555v6)** | 2024-12-21 | 2026-11-23 |  |
+| **[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://arxiv.org/abs/2611.29912v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[Beyond Language Optimization: Enhancing Visual Representations for Radiology Report Generation](https://arxiv.org/abs/2611.29783v1)** | 2026-11-22 | 2026-11-22 |  |
+| **[S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?](https://arxiv.org/abs/2611.29773v1)** | 2026-11-22 | 2026-11-22 | <details><summary>26 pa...</summary><p>26 pages. Lang Lin, Tianyu Chen, Yi Gu, Yang Zhao, Xinran Song and Xinyang Liu contributed equally. Code and data: https://github.com/zhaoyang02/S1Arena-MM ; media: https://huggingface.co/datasets/Swindl/S1Arena-MM</p></details> |
 
