@@ -24,7 +24,7 @@ with open("README.md", "r") as f:
 topics = [
     {
         "name": "Video Anomaly Detection", 
-        "variants": ["Video Anom", "Video Abnormal"]
+        "variants": ["Video Anomaly", "Video Abnormal"]
     },
     {
         "name": "Video Understanding", 
