@@ -7,16 +7,19 @@ Papers are sorted by last update time, with up to 25 query results per topic bef
 
 You can click the 'Watch' button to receive daily email notifications.
 
-Last update: 2026-11-26
+Last update: 2026-11-27
 
 ## Video Anomaly Detection
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
+| **[EvoVAU: Tool Evolution for Video Anomaly Understanding](https://arxiv.org/abs/2611.33808v1)** | 2026-11-25 | 2026-11-25 |  |
 | **[VIDE : Training-Free Video Anomaly Detection via Visual Intrinsic Distribution Estimation](https://arxiv.org/abs/2611.32138v1)** | 2026-11-24 | 2026-11-24 |  |
 | **[DAT: Dual-Aware Adaptive Transmission with Small-Large Model Collaboration for Edge-Cloud Anomaly Detection](https://arxiv.org/abs/2604.05375v2)** | 2026-04-07 | 2026-11-17 | <details><summary>9 pag...</summary><p>9 pages, 7 figures. Submitted to AAAI 2027</p></details> |
 | **[Region-VAD: Video Anomaly Localization and Detection via Region Selection](https://arxiv.org/abs/2611.21132v1)** | 2026-11-16 | 2026-11-16 | <details><summary>This ...</summary><p>This paper has been accepted in the RWS workshop at WACV 2027</p></details> |
 | **[How to Explain your Unexplainable Video Anomaly Detector](https://arxiv.org/abs/2611.21131v1)** | 2026-11-16 | 2026-11-16 | <details><summary>This ...</summary><p>This paper has been accepted at the RWS workshop WACV 2027</p></details> |
 | **[Multimodal Training with Knowledge Traction for Video Anomaly Detection](https://arxiv.org/abs/2611.09536v1)** | 2026-11-06 | 2026-11-06 | <details><summary>15 pa...</summary><p>15 pages, 10 figures, 8 tables</p></details> |
+| **[SEEK-VAU: Towards Evidence-Faithful Video Anomaly Understanding via Agentic Search](https://arxiv.org/abs/2611.04554v1)** | 2026-11-03 | 2026-11-03 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026 (main conference track). 27 pages, 5 figures</p></details> |
+| **[CaC: Advancing Video Reward Models via Hierarchical Spatiotemporal Concentrating](https://arxiv.org/abs/2605.11723v4)** | 2026-05-12 | 2026-10-29 | <details><summary>Accep...</summary><p>Accept to NeurIPS 2026, 27 pages, 10 figures</p></details> |
 | **[Efficient Zero-Shot Video Anomaly Detection via Signal-Aware Adaptive Fusion (SAAF)](https://arxiv.org/abs/2610.32486v1)** | 2026-10-23 | 2026-10-23 | <details><summary>Accep...</summary><p>Accepted at WACV 2027</p></details> |
 | **[Guided Zero-Shot Anomaly Explanation for Anonymized Crowd Video Monitoring: Context, Categorization, and Spatial Localization](https://arxiv.org/abs/2610.32073v1)** | 2026-10-23 | 2026-10-23 | <details><summary>21 pa...</summary><p>21 pages, 12 figures, 13 tables, preprint</p></details> |
 | **[MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models](https://arxiv.org/abs/2610.31478v1)** | 2026-10-22 | 2026-10-22 | <details><summary>Accep...</summary><p>Accepted at BMVC 2026. Includes supplementary material</p></details> |
@@ -24,6 +27,7 @@ Last update: 2026-11-26
 | **[YUTELA: A Scalable Edge Cloud AIoT System for Multi-Site Video Anomaly Detection with Scene Specific Adaptation](https://arxiv.org/abs/2610.26468v1)** | 2026-10-19 | 2026-10-19 |  |
 | **[Auditing Observation-Quality Shortcuts in the Evaluation of Person-Centered Motion for Video Anomaly Detection](https://arxiv.org/abs/2610.16471v1)** | 2026-10-12 | 2026-10-12 | 9 pages, 2 figures |
 | **[Anomaly-Guided Observation and Two-Level Semantic Feedback for Training-Free Video Anomaly Analysis](https://arxiv.org/abs/2610.16324v1)** | 2026-10-12 | 2026-10-12 |  |
+| **[Learning Temporal Evidence Selection for Video Anomaly Understanding](https://arxiv.org/abs/2610.16299v1)** | 2026-10-12 | 2026-10-12 |  |
 | **[SphereVAD: Training-Free Video Anomaly Detection via Geodesic Inference on the Unit Hypersphere](https://arxiv.org/abs/2605.08003v2)** | 2026-05-08 | 2026-10-11 | 48 pages, 25 figures |
 | **[Frequency-Guided Diffusion Model with Perturbation Training for Skeleton-Based Video Anomaly Detection](https://arxiv.org/abs/2412.03044v4)** | 2024-12-04 | 2026-10-11 |  |
 | **[A Unified Score Matching Paradigm for Video Anomaly Detection and Anticipation](https://arxiv.org/abs/2610.11149v1)** | 2026-10-08 | 2026-10-08 |  |
@@ -33,14 +37,19 @@ Last update: 2026-11-26
 | **[Cog-VADU: A Training-Free Cognitive Reasoning Framework for Video Anomaly Detection and Understanding](https://arxiv.org/abs/2610.01754v1)** | 2026-10-01 | 2026-10-01 | <details><summary>Publi...</summary><p>Published in Transactions on Machine Learning Research (TMLR), 2026. 39 pages</p></details> |
 | **[PARSEE-VAD: Efficient Training-Free Online Video Anomaly Detection via Proposition-Aware Reasoning and Streaming Evidence Escalation](https://arxiv.org/abs/2609.33236v2)** | 2026-09-27 | 2026-09-29 | <details><summary>Minor...</summary><p>Minor formatting correction</p></details> |
 | **[Decision Readouts for Text-Mediated Video Anomaly Detection: An Exploratory Evaluation of Jev and Qwen](https://arxiv.org/abs/2609.34180v1)** | 2026-09-28 | 2026-09-28 | <details><summary>19 pa...</summary><p>19 pages, 2 figures; exploratory preprint</p></details> |
-| **[Rethinking Open-World Video Anomaly Detection: Diagnosing Definition Blindness](https://arxiv.org/abs/2607.20780v2)** | 2026-07-22 | 2026-09-26 | Preprint |
-| **[A VLM Answer Is Not an Anomaly Score: Rank Compression Across Image and Video Anomaly Detection](https://arxiv.org/abs/2608.21244v3)** | 2026-08-21 | 2026-09-26 | Preprint |
-| **[Look Inside Each Video: Rethinking How Video Anomaly Detection Is Evaluated](https://arxiv.org/abs/2608.21854v2)** | 2026-08-22 | 2026-09-26 | Preprint |
-| **[Beyond Isolated Entities: Relation-Aware Multi-Entity Modeling for Unsupervised Video Anomaly Detection](https://arxiv.org/abs/2609.31753v1)** | 2026-09-23 | 2026-09-23 | <details><summary>The s...</summary><p>The source code will be made publicly available at https://github.com/ppworkhard/INTERACT</p></details> |
 
 ## Video Understanding
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
+| **[ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration](https://arxiv.org/abs/2611.34903v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering](https://arxiv.org/abs/2611.34545v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[HAS: Hierarchical Adaptive Frame Sampling for Video Understanding](https://arxiv.org/abs/2611.34544v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment](https://arxiv.org/abs/2611.34521v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[Rethinking Visual Token Compression for Video Large Language Models: A Simple Yet Strong Baseline](https://arxiv.org/abs/2609.35394v2)** | 2026-09-28 | 2026-11-25 |  |
+| **[OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.33861v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates](https://arxiv.org/abs/2611.33751v1)** | 2026-11-25 | 2026-11-25 | <details><summary>19 pa...</summary><p>19 pages, including appendix. Code: https://github.com/Su-my/VAPOR</p></details> |
+| **[Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?](https://arxiv.org/abs/2611.33474v1)** | 2026-11-24 | 2026-11-24 |  |
+| **[Searching Ultra-Long Videos with Decision Models](https://arxiv.org/abs/2611.33368v1)** | 2026-11-24 | 2026-11-24 | <details><summary>Our c...</summary><p>Our code is available at https://github.com/CeeZh/DeLoVi</p></details> |
 | **[GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?](https://arxiv.org/abs/2611.33020v1)** | 2026-11-24 | 2026-11-24 | <details><summary>Proje...</summary><p>Project page: https://zhangce01.github.io/grape-bench/</p></details> |
 | **[OmniHarness-RSI: Modality-Aware Harness Evolution for Omnimodal Understanding](https://arxiv.org/abs/2611.32951v1)** | 2026-11-24 | 2026-11-24 |  |
 | **[Efficient Video Retrieval Augmented Generation via Token Allocation](https://arxiv.org/abs/2611.32938v1)** | 2026-11-24 | 2026-11-24 |  |
@@ -57,42 +66,33 @@ Last update: 2026-11-26
 | **[OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?](https://arxiv.org/abs/2611.31022v1)** | 2026-11-23 | 2026-11-23 |  |
 | **[RAPID: Codec-Aware Video Decoding for Efficient Long-Video Understanding](https://arxiv.org/abs/2611.30557v1)** | 2026-11-23 | 2026-11-23 | 16 pages, 16 figures |
 | **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 | 2026-11-23 |  |
-| **[AVIS: Adaptive Test-Time Scaling for Vision-Language Models](https://arxiv.org/abs/2606.11576v2)** | 2026-06-10 | 2026-11-23 | <details><summary>NeurI...</summary><p>NeurIPS 2026. Project page: https://avis-vlm.github.io/</p></details> |
-| **[Teaching How to Reason, Beyond What to Answer: Evidence-Faithful On-Policy Distillation for streaming video understanding](https://arxiv.org/abs/2611.30040v1)** | 2026-11-23 | 2026-11-23 |  |
-| **[SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?](https://arxiv.org/abs/2611.06083v2)** | 2026-11-04 | 2026-11-23 |  |
-| **[Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution](https://arxiv.org/abs/2611.29901v1)** | 2026-11-23 | 2026-11-23 | <details><summary>7 pag...</summary><p>7 pages, 10 figures, 2 tables</p></details> |
-| **[Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs](https://arxiv.org/abs/2611.29728v1)** | 2026-11-22 | 2026-11-22 |  |
-| **[CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation](https://arxiv.org/abs/2611.29489v1)** | 2026-11-22 | 2026-11-22 |  |
-| **[ASSEMBLE: Atomic Skills for Evidence-Grounded Video Reasoning](https://arxiv.org/abs/2609.32466v2)** | 2026-09-26 | 2026-11-22 |  |
-| **[MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding](https://arxiv.org/abs/2611.29154v1)** | 2026-11-22 | 2026-11-22 |  |
-| **[Pop-Up Distractions Reveal Bag-of-Events Behavior in Video Large Language Models](https://arxiv.org/abs/2605.27101v3)** | 2026-05-26 | 2026-11-21 | EACL 2027 |
 
 ## Multimodal Large Language Model
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
-| **[Teaching Time Without Losing General Retrieval: Adapting Multimodal Embeddings for Time-Sensitive Video Retrieval](https://arxiv.org/abs/2611.32971v1)** | 2026-11-24 | 2026-11-24 | <details><summary>24 pa...</summary><p>24 pages, 11 figures, 14 tables</p></details> |
-| **[VENOMREC: Cross-Modal Interactive Poisoning for Targeted Promotion in Multimodal LLM Recommender Systems](https://arxiv.org/abs/2602.06409v3)** | 2026-02-06 | 2026-11-24 | <details><summary>Accep...</summary><p>Accepted at ICML 2026</p></details> |
-| **[C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems](https://arxiv.org/abs/2611.32780v1)** | 2026-11-24 | 2026-11-24 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
-| **[SIEVES: Selective Prediction Generalizes through Visual Evidence Scoring](https://arxiv.org/abs/2604.25855v3)** | 2026-04-28 | 2026-11-24 | <details><summary>45 pa...</summary><p>45 pages. NeurIPS 2026 camera-ready version. Code: https://github.com/hector-gr/SIEVES</p></details> |
-| **[Are We Rewarding the Wrong Module? Module-Specific Policy Optimization for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.32687v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[Evaluating Latent Knowledge Stability in Multimodal Large Language Models](https://arxiv.org/abs/2611.32566v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://arxiv.org/abs/2611.29912v2)** | 2026-11-23 | 2026-11-24 | <details><summary>18 pa...</summary><p>18 pages, 8 figures. Project page: https://zju3dv.github.io/SuperNav-1.5/</p></details> |
-| **[ViDM: Efficient and Order-Robust Parallel Visual Decision Making](https://arxiv.org/abs/2611.32461v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning](https://arxiv.org/abs/2602.09850v5)** | 2026-02-10 | 2026-11-24 |  |
-| **[ASTERISM: Do Multimodal LLMs Actually Look at All the Images?](https://arxiv.org/abs/2611.32316v1)** | 2026-11-24 | 2026-11-24 | <details><summary>Code ...</summary><p>Code and datasets: https://github.com/chanseul01/ASTERISM</p></details> |
-| **[VC-OPD: Learning to See What Matters via Visual Cue On-Policy Self-Distillation](https://arxiv.org/abs/2611.32292v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907v2)** | 2026-08-10 | 2026-11-24 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. Project page: https://mainaksingha01.github.io/DistMoE</p></details> |
-| **[Taming Hallucinations: Boosting MLLMs' Video Understanding via Counterfactual Video Generation](https://arxiv.org/abs/2512.24271v2)** | 2025-12-30 | 2026-11-24 | 18 pages |
-| **[AdaGEM: Granularity Adaptation and Geospatial Evidence Modulation for Ultra-High-Resolution Remote Sensing Understanding](https://arxiv.org/abs/2608.15075v2)** | 2026-08-15 | 2026-11-24 |  |
-| **[SCOPE: Evaluating and Enhancing Permission Explanation Transparency in Mobile Apps](https://arxiv.org/abs/2611.32122v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[Clinical3D-Bench: Evaluating and Improving Spatial Intelligence of Multimodal LLMs in Hospital Environments](https://arxiv.org/abs/2611.32094v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[More Powerful, Less Verifiable? Mitigating Hard-to-Verify Hallucinations in MLLM's Reinforcement Learning](https://arxiv.org/abs/2611.32055v1)** | 2026-11-24 | 2026-11-24 | 20 pages, 11 figures |
-| **[Pinpoint: Grounded Worldwide Image Geolocation via Cross-Source Retrieval and Reranking](https://arxiv.org/abs/2606.04133v2)** | 2026-06-02 | 2026-11-24 | <details><summary>Accep...</summary><p>Accepted to NeurIPS 2026</p></details> |
-| **[Describe, Don't Decide: Correcting Answer Bias in Multimodal LLMs](https://arxiv.org/abs/2611.31988v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[InCue: Making Better Use of What Multimodal LLMs Already See at Test Time](https://arxiv.org/abs/2611.31987v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[MemVerse: Multimodal Memory for Lifelong Learning Agents](https://arxiv.org/abs/2512.03627v3)** | 2025-12-03 | 2026-11-24 | <details><summary>26 pa...</summary><p>26 pages, 7 figures, 15 tables; Accepted by EACL Findings 2027</p></details> |
-| **[EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries](https://arxiv.org/abs/2611.28574v2)** | 2026-11-21 | 2026-11-24 | <details><summary>28 pa...</summary><p>28 pages, 26 figures. Project page: https://evovim.github.io/</p></details> |
-| **[Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and Faithfulness of Reasoning](https://arxiv.org/abs/2605.08965v3)** | 2026-05-09 | 2026-11-24 |  |
-| **[SciFig2Data: A Workflow for Recovering Structured Data from Scientific Figures](https://arxiv.org/abs/2611.31787v1)** | 2026-11-24 | 2026-11-24 |  |
-| **[Look Before You Commit: Visual-Evidence-Guided Decoding for Multimodal Diffusion Language Models](https://arxiv.org/abs/2611.31677v1)** | 2026-11-23 | 2026-11-23 |  |
+| **[ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration](https://arxiv.org/abs/2611.34903v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[Stranger Things: When Objects Appear Without Their Typical Neighbors](https://arxiv.org/abs/2611.34881v1)** | 2026-11-25 | 2026-11-25 | <details><summary>This ...</summary><p>This paper was accepted to the 40th Conference on Neural Information Processing Systems (NeurIPS 2026). Track on Evaluations and Datasets. Dataset: huggingface.co/datasets/sidgairo18/strange-bench</p></details> |
+| **[ASTERISM: Do Multimodal LLMs Actually Look at All the Images?](https://arxiv.org/abs/2611.32316v2)** | 2026-11-24 | 2026-11-25 | <details><summary>Code ...</summary><p>Code and datasets: https://github.com/chanseul01/ASTERISM</p></details> |
+| **[SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing](https://arxiv.org/abs/2611.34700v1)** | 2026-11-25 | 2026-11-25 | <details><summary>20 pa...</summary><p>20 pages, including supplementary material</p></details> |
+| **[C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems](https://arxiv.org/abs/2611.32780v2)** | 2026-11-24 | 2026-11-25 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
+| **[Benchmark Everything Everywhere All at Once](https://arxiv.org/abs/2606.06462v2)** | 2026-06-04 | 2026-11-25 |  |
+| **[SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation](https://arxiv.org/abs/2611.34598v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v1)** | 2026-11-25 | 2026-11-25 | 101 pages |
+| **[HAS: Hierarchical Adaptive Frame Sampling for Video Understanding](https://arxiv.org/abs/2611.34544v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[CONCOR: Benchmarking Contrastive Decoding for Visual Hallucination Mitigation Beyond Final-Output Performance](https://arxiv.org/abs/2611.30460v2)** | 2026-11-23 | 2026-11-25 |  |
+| **[Medical Image Alignment Assessment as a Test of Generalist Visual Reasoning in Frontier Multimodal Models](https://arxiv.org/abs/2610.06896v2)** | 2026-09-28 | 2026-11-25 |  |
+| **[Grounding User Preferences in Shared Multimodal Concepts for Recommendation](https://arxiv.org/abs/2611.34436v1)** | 2026-11-25 | 2026-11-25 | <details><summary>Accep...</summary><p>Accepted at WSDM 2027 (Main Conference). 10 pages, 7 figures, 6 tables</p></details> |
+| **[In- and Out-of-Distribution Generalization of Reasoning in Multimodal LLMs for Simple Visual Planning Tasks](https://arxiv.org/abs/2602.15460v2)** | 2026-02-17 | 2026-11-25 |  |
+| **[HumanPhys: A Human-Centric Physical-World Perception Benchmark for Real-World Visual Reasoning](https://arxiv.org/abs/2610.14679v2)** | 2026-10-10 | 2026-11-25 |  |
+| **[WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation](https://arxiv.org/abs/2611.34292v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation](https://arxiv.org/abs/2611.34249v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning](https://arxiv.org/abs/2611.26380v3)** | 2026-11-19 | 2026-11-25 | 44 pages |
+| **[Can You Predict the Next Mind in the Symphony? Toward Multi-Turn Multi-Party Mental World Modeling](https://arxiv.org/abs/2611.02988v2)** | 2026-11-02 | 2026-11-25 | 15 pages |
+| **[Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning](https://arxiv.org/abs/2611.34152v1)** | 2026-11-25 | 2026-11-25 | <details><summary>31 pa...</summary><p>31 pages, 32 figures, 29 tables. Code: https://github.com/suat-llm/GridProbe</p></details> |
+| **[Projector Subspace Optimization for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.34078v1)** | 2026-11-25 | 2026-11-25 | <details><summary>29 pa...</summary><p>29 pages, 12 figures, including supplementary material</p></details> |
+| **[QK-Bench: Benchmarking Quantitative Kinematic Understanding for Dynamic Spatial Intelligence](https://arxiv.org/abs/2611.33991v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents](https://arxiv.org/abs/2611.33935v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[EATS: Scaling Tool-Use Experience for Medical Reasoning Agents](https://arxiv.org/abs/2611.33897v1)** | 2026-11-25 | 2026-11-25 |  |
+| **[K12Vista: Exploring the Boundaries of MLLMs in K-12 Education](https://arxiv.org/abs/2506.01676v2)** | 2025-06-02 | 2026-11-25 |  |
 
