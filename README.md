@@ -7,11 +7,13 @@ Papers are sorted by last update time, with up to 25 query results per topic bef
 
 You can click the 'Watch' button to receive daily email notifications.
 
-Last update: 2026-12-17
+Last update: 2026-12-18
 
 ## Video Anomaly Detection
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
+| **[VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](https://arxiv.org/abs/2612.26190v1)** | 2026-12-16 | 2026-12-16 | <details><summary>23 pa...</summary><p>23 pages, 15 figures, 5 tables, including supplementary material. Project page: https://mlv.kaist.ac.kr/VideoFoundry/</p></details> |
+| **[CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift](https://arxiv.org/abs/2612.26062v1)** | 2026-12-16 | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027. Project page: [https://perceptualai-lab.github.io/CORE-VAD/](https://perceptualai-lab.github.io/CORE-VAD/)</p></details> |
 | **[QVAD: A Question-Centric Agentic Framework for Efficient and Training-Free Video Anomaly Detection](https://arxiv.org/abs/2604.03040v2)** | 2026-04-03 | 2026-12-13 |  |
 | **[SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding](https://arxiv.org/abs/2612.20127v1)** | 2026-12-12 | 2026-12-12 |  |
 | **[Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection](https://arxiv.org/abs/2612.19737v1)** | 2026-12-12 | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
@@ -35,12 +37,18 @@ Last update: 2026-12-17
 | **[CaC: Advancing Video Reward Models via Hierarchical Spatiotemporal Concentrating](https://arxiv.org/abs/2605.11723v4)** | 2026-05-12 | 2026-10-29 | <details><summary>Accep...</summary><p>Accept to NeurIPS 2026, 27 pages, 10 figures</p></details> |
 | **[Efficient Zero-Shot Video Anomaly Detection via Signal-Aware Adaptive Fusion (SAAF)](https://arxiv.org/abs/2610.32486v1)** | 2026-10-23 | 2026-10-23 | <details><summary>Accep...</summary><p>Accepted at WACV 2027</p></details> |
 | **[Guided Zero-Shot Anomaly Explanation for Anonymized Crowd Video Monitoring: Context, Categorization, and Spatial Localization](https://arxiv.org/abs/2610.32073v1)** | 2026-10-23 | 2026-10-23 | <details><summary>21 pa...</summary><p>21 pages, 12 figures, 13 tables, preprint</p></details> |
-| **[MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models](https://arxiv.org/abs/2610.31478v1)** | 2026-10-22 | 2026-10-22 | <details><summary>Accep...</summary><p>Accepted at BMVC 2026. Includes supplementary material</p></details> |
-| **[MS2CAST: A Video Anomaly Detection Framework via Multi-Scale Spatial Cross-Attention and Efficient Spatiotemporal Networks](https://arxiv.org/abs/2610.29649v1)** | 2026-10-21 | 2026-10-21 |  |
 
 ## Video Understanding
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
+| **[VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding](https://arxiv.org/abs/2612.26985v1)** | 2026-12-16 | 2026-12-16 | <details><summary>14 pa...</summary><p>14 pages, 10 figures, 11 tables</p></details> |
+| **[Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition](https://arxiv.org/abs/2612.26227v1)** | 2026-12-16 | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
+| **[Video-HopChain: Multi-Hop Questions and Confidence-Gated Exploration for Video Reasoning Models](https://arxiv.org/abs/2609.25773v4)** | 2026-09-22 | 2026-12-16 |  |
+| **[SCOUT: Segment Curation for Optimal Understanding of Long-Form Videos](https://arxiv.org/abs/2612.26133v1)** | 2026-12-16 | 2026-12-16 | 20 pages, 7 figures |
+| **[Screen Time Is Not World Time: Two Clocks for Understanding Temporally Desynchronized Video](https://arxiv.org/abs/2612.26095v1)** | 2026-12-16 | 2026-12-16 |  |
+| **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075v1)** | 2026-12-16 | 2026-12-16 | <details><summary>31 pa...</summary><p>31 pages, including appendix. Project page: https://polyu-vclab.github.io/StreamDuo-page/ Code: https://github.com/PolyU-VCLab/StreamDuo</p></details> |
+| **[$C^2$: Content-Aware Token Compression for Efficient Video LLMs](https://arxiv.org/abs/2612.26061v1)** | 2026-12-16 | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027. Code is available at https://github.com/wwwjjn/C2</p></details> |
+| **[Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding](https://arxiv.org/abs/2612.25971v1)** | 2026-12-16 | 2026-12-16 |  |
 | **[TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502v1)** | 2026-12-15 | 2026-12-15 |  |
 | **[Token Merging via Spatiotemporal Information Mining for Surgical Video Understanding](https://arxiv.org/abs/2509.23672v2)** | 2025-09-28 | 2026-12-15 |  |
 | **[UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction](https://arxiv.org/abs/2612.24193v1)** | 2026-12-15 | 2026-12-15 |  |
@@ -58,18 +66,23 @@ Last update: 2026-12-17
 | **[CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://arxiv.org/abs/2612.11463v3)** | 2026-12-07 | 2026-12-14 | <details><summary>25 pa...</summary><p>25 pages, 12 figures, 10 tables. Technical report</p></details> |
 | **[Dual Stream Visual Perception for High-Frame-Rate Video Understanding](https://arxiv.org/abs/2612.21727v1)** | 2026-12-14 | 2026-12-14 |  |
 | **[Connecting the Dots: Turning Video Collections into Illustrated Learning Reports](https://arxiv.org/abs/2612.21700v1)** | 2026-12-14 | 2026-12-14 | 16 pages |
-| **[FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427v2)** | 2026-10-08 | 2026-12-14 |  |
-| **[Vidi3: Toward Fine-grained Perception for Video Understanding and Creation](https://arxiv.org/abs/2612.21337v1)** | 2026-12-14 | 2026-12-14 |  |
-| **[EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices](https://arxiv.org/abs/2612.17232v2)** | 2026-12-10 | 2026-12-13 | <details><summary>Proje...</summary><p>Project page: https://ahmedheakl.github.io/EfficientStream/</p></details> |
-| **[Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](https://arxiv.org/abs/2612.20160v1)** | 2026-12-12 | 2026-12-12 | <details><summary>21 pa...</summary><p>21 pages, 6 figures, 9 tables. Code and benchmark kit open-source in Annolid (https://github.com/healthonrails/annolid)</p></details> |
-| **[Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap](https://arxiv.org/abs/2612.20089v1)** | 2026-12-12 | 2026-12-12 |  |
-| **[CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding](https://arxiv.org/abs/2612.19683v1)** | 2026-12-12 | 2026-12-12 |  |
-| **[Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding](https://arxiv.org/abs/2612.19628v1)** | 2026-12-12 | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
-| **[PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding](https://arxiv.org/abs/2612.07981v2)** | 2026-12-04 | 2026-12-11 | <details><summary>29 pa...</summary><p>29 pages, 2 figures, 10 tables</p></details> |
 
 ## Multimodal Large Language Model
 | **Title** | **First Submitted** | **Last Updated** | **Comment** |
 | --- | --- | --- | --- |
+| **[VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding](https://arxiv.org/abs/2612.26985v1)** | 2026-12-16 | 2026-12-16 | <details><summary>14 pa...</summary><p>14 pages, 10 figures, 11 tables</p></details> |
+| **[VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration](https://arxiv.org/abs/2601.22674v4)** | 2026-01-30 | 2026-12-16 | <details><summary>ICLR2...</summary><p>ICLR2026, Code Link: https://github.com/hanxunyu/VisionTrim</p></details> |
+| **[Multimodal Authority Routing for Inference-Time Jailbreak Defense](https://arxiv.org/abs/2612.23209v2)** | 2026-12-14 | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
+| **[MELLM: A Flow-Guided Large Language Model for Micro-Expression Understanding](https://arxiv.org/abs/2505.07007v4)** | 2025-05-11 | 2026-12-16 |  |
+| **[Hallucination-aware Faithful Reasoning in Remote Sensing](https://arxiv.org/abs/2610.18369v2)** | 2026-10-13 | 2026-12-16 |  |
+| **[Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation](https://arxiv.org/abs/2612.03246v2)** | 2026-12-02 | 2026-12-16 | Under review |
+| **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075v1)** | 2026-12-16 | 2026-12-16 | <details><summary>31 pa...</summary><p>31 pages, including appendix. Project page: https://polyu-vclab.github.io/StreamDuo-page/ Code: https://github.com/PolyU-VCLab/StreamDuo</p></details> |
+| **[CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift](https://arxiv.org/abs/2612.26062v1)** | 2026-12-16 | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027. Project page: [https://perceptualai-lab.github.io/CORE-VAD/](https://perceptualai-lab.github.io/CORE-VAD/)</p></details> |
+| **[Numbers Matter: Rethinking Numerical Reasoning for CAD Generation](https://arxiv.org/abs/2612.23178v2)** | 2026-12-14 | 2026-12-16 | <details><summary>Proje...</summary><p>Project page: https://tanxserious.github.io/NumCAD/</p></details> |
+| **[Scaling Commonsense Test Oracles: Automatically Mining Testing Commonsense from Mobile App Bug Reports](https://arxiv.org/abs/2612.25981v1)** | 2026-12-16 | 2026-12-16 |  |
+| **[TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement](https://arxiv.org/abs/2612.25962v1)** | 2026-12-16 | 2026-12-16 |  |
+| **[Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs](https://arxiv.org/abs/2611.25537v2)** | 2026-11-19 | 2026-12-16 |  |
+| **[Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs](https://arxiv.org/abs/2612.02370v4)** | 2026-12-01 | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027</p></details> |
 | **[ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/abs/2612.25148v1)** | 2026-12-15 | 2026-12-15 |  |
 | **[Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?](https://arxiv.org/abs/2607.29222v3)** | 2026-07-31 | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
 | **[Unlocking the Embedding Potential of MLLMs through Causal Reasoning](https://arxiv.org/abs/2612.24726v1)** | 2026-12-15 | 2026-12-15 |  |
@@ -82,17 +95,4 @@ Last update: 2026-12-17
 | **[Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283v1)** | 2026-12-15 | 2026-12-15 |  |
 | **[OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding](https://arxiv.org/abs/2612.24124v1)** | 2026-12-15 | 2026-12-15 | <details><summary>12 pa...</summary><p>12 pages, 5 figures, 5 tables</p></details> |
 | **[SIGHT-Bench: Diagnosing Reference-Frame Consistency and Global Spatial Reasoning in Multimodal Models](https://arxiv.org/abs/2612.24114v1)** | 2026-12-15 | 2026-12-15 |  |
-| **[HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation](https://arxiv.org/abs/2612.24081v1)** | 2026-12-15 | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to AAAI-27 Main Technical Track. 9 pages, 4 figures</p></details> |
-| **[Rethinking the Text-Vision Reasoning Imbalance in MLLMs through the Lens of Training Recipes](https://arxiv.org/abs/2510.22836v3)** | 2025-10-26 | 2026-12-15 | <details><summary>Findi...</summary><p>Findings of EACL 2027</p></details> |
-| **[OmniAD: Intrinsic Anomaly Detection and Reasoning via Semantic Anomaly Encoding](https://arxiv.org/abs/2505.22039v3)** | 2025-05-28 | 2026-12-15 |  |
-| **[HAVE: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation](https://arxiv.org/abs/2612.24030v1)** | 2026-12-15 | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
-| **[Benchmarking Video Reward Models Against Human Preference](https://arxiv.org/abs/2612.24019v1)** | 2026-12-15 | 2026-12-15 |  |
-| **[Multimodal Large Language Models for Remote Sensing Image Understanding: Domain-Specific or General-Purpose?](https://arxiv.org/abs/2607.20284v2)** | 2026-07-22 | 2026-12-15 | 32 pages, 15 figures |
-| **[INTERVENE: Benchmarking How Models Understand and Visualize Real-World Urban Interventions](https://arxiv.org/abs/2612.23933v1)** | 2026-12-15 | 2026-12-15 |  |
-| **[Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents](https://arxiv.org/abs/2607.22014v2)** | 2026-07-24 | 2026-12-15 | AAAI 2027 |
-| **[SER: Learning to Ground Video Reasoning with Semantic Evidence Rewards](https://arxiv.org/abs/2606.24726v2)** | 2026-06-23 | 2026-12-15 | <details><summary>accep...</summary><p>accepted by AAAI 2027</p></details> |
-| **[MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507v2)** | 2026-12-02 | 2026-12-15 | <details><summary>Proje...</summary><p>Project page: https://orange-3dv-team.github.io/MoBack/ Code: https://github.com/Orange-3DV-Team/MoBack Weights: https://huggingface.co/ShaoDingBao/MoBack-Turbo v2 clarifies the release of the inference code, weights and ComfyUI workflows</p></details> |
-| **[CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding](https://arxiv.org/abs/2612.05248v3)** | 2026-12-03 | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 Main</p></details> |
-| **[Generalized CycleGRPO for Fine-Grained Multimodal Understanding and Grounding](https://arxiv.org/abs/2610.29552v2)** | 2026-10-21 | 2026-12-15 | <details><summary>31 pa...</summary><p>31 pages, 14 figures, 16 tables</p></details> |
-| **[REEL: Learning a Video Retriever to Match Event Order and Local Content](https://arxiv.org/abs/2612.23739v1)** | 2026-12-15 | 2026-12-15 |  |
 
